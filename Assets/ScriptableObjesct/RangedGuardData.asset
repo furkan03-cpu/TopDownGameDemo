@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5f307b4b140115f4a9284524f966f6c2, type: 3}
   m_Name: RangedGuardData
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
-  maxHealth: 50
-  patrolSpeed: 2
+  maxHealth: 40
+  patrolSpeed: 2.5
   chaseSpeed: 3.5
   detectionRange: 7
-  attackRange: 1.5
+  attackRange: 6
   attackDamage: 10
   attackCooldown: 1
-  fleeHealthPercentage: 0.3
+  fleeHealthPercentage: 0.4
